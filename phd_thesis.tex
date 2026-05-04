@@ -1,0 +1,276 @@
+\documentclass[12pt]{book}
+\usepackage[figuresright]{rotating}
+\usepackage{pdflscape}
+\usepackage{adjustbox}
+\usepackage{titlesec}
+\usepackage[normalem]{ulem}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{csquotes}
+\usepackage{float}
+\usepackage{soul}
+\setcounter{secnumdepth}{3}
+\usepackage{booktabs}
+% \usepackage[caption = false]{subfig}
+\usepackage{amsmath}
+\PassOptionsToPackage{hyphens}{url}\usepackage{hyperref}
+\titleformat*{\section}{\LARGE\bfseries}
+\titleformat*{\subsection}{\Large\bfseries}
+\titleformat*{\subsubsection}{\large\bfseries}
+\titleformat*{\paragraph}{\large\bfseries}
+\titleformat*{\subparagraph}{\large\bfseries}
+\usepackage{pgfplots}
+\usepackage{adjustbox}
+\renewcommand{\&}{\textup{\symbol{`\&}}}
+\interfootnotelinepenalty=10000
+% \usepackage{biblatex}
+% Check the settings here for natbib
+\usepackage[nottoc]{tocbibind}
+\usepackage{natbib}
+\usetikzlibrary{matrix, positioning}
+
+\mathchardef\mhyphen="2D % Define a "math hyphen"
+
+\usepackage{enumitem}
+\usepackage{todonotes}
+
+% for the drawings
+\usepackage{tikz}
+\usepackage{listofitems} % for \readlist to create arrays
+\usepackage{multirow}
+
+\usepackage{CJKutf8}
+
+\usepackage{amssymb}
+% Your other packages and settings
+
+\usepackage[dvipsnames]{xcolor}
+\usepackage{geometry}
+\usepackage{bibentry}
+\usepackage{bbm}
+
+% \addbibresource{references.bib}
+
+\title{Your title here}
+\author{\textbf{Your name here}\\
+Relatore: Nome e cognome relatore \\
+Correlatori: Nomi e cognomi correlatori\\
+Department of Interpreting and Translation\\
+Alma Mater Studiorum--Universit\`a di Bologna\\
+Forl\`i, Italy
+}
+\date{June 2021}
+\pgfplotsset{compat=1.15}
+
+\begin{document}
+
+\nobibliography*
+
+\begin{titlepage}
+\newgeometry{top=2cm, bottom=2cm, left=2.5cm, right=2.5cm}
+\centering
+
+\includegraphics[width=0.4\textwidth]{./figs/alma_mater_logo.png}\\[0.3cm]
+
+% {\color{BrickRed}\Large\scshape Alma Mater Studiorum\\Università di Bologna\par}
+\vspace{0.5cm}
+
+{DOTTORATO DI RICERCA IN\par}
+\vspace{0.5cm}
+{TRADUZIONE, INTERPRETAZIONE E INTERCULTURALITA'\par}
+\vspace{0.5cm}
+{\normalsize Ciclo 39\par}
+
+\vspace{0.5cm}
+
+\begin{flushleft}
+\textbf{Gruppo Scientifico Disciplinare:} 01/INFO-01 INFORMATICA\\[0.3cm]
+\textbf{Settore Scientifico Disciplinare:} INF/01 INFORMATICA
+\end{flushleft}
+
+\vspace{1cm}
+{I UNDERSTAND LESS THAN I DID THREE YEARS AGO:  \\ THINK TWICE BEFORE DOING THIS TO YOURSELF\par}
+\vspace{1cm}
+
+\begin{flushleft}
+\textbf{Presentata da:} Some Guy (who had nothing better to do than make this template)
+\end{flushleft}
+
+% \vfill
+
+\vspace{1cm}
+
+\noindent
+\begin{minipage}[t]{0.47\textwidth}
+\raggedright
+\textbf{Coordinatore Dottorato}\\[0.3cm]
+Name Surname 1
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.47\textwidth}
+\raggedright
+\textbf{Supervisore}\\[0.3cm]
+Name Surname 2\\[0.5cm]
+\textbf{Co-supervisori}\\[0.3cm]
+Name Surname 3\\[0.2cm]
+Name Surname 4
+\end{minipage}
+
+\vfill
+
+{\normalsize\textbf{Esame finale anno 202X}}
+
+\end{titlepage}
+\restoregeometry
+
+\renewcommand{\thepage}{\roman{page}}%
+\setcounter{page}{1}
+
+\chapter*{Acknowledgements}
+
+Make sure not to sound too passive- aggressive against You-Know-Who.
+
+\thispagestyle{empty}
+
+
+
+\chapter*{Abstract}
+
+A vast body of research shows that pursuing a PhD is a pretty bad idea for your finances and mental health. As if it was needed, this work supports this thesis.
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+\renewcommand{\thepage}{\arabic{page}}
+
+\chapter{Introduction}
+\label{ch:intro}
+
+\section{Motivation}
+\label{ch:intro:sec:motivation}
+
+Make some stuff up about why you chose to spend three years of your life pursuing a PhD.
+
+\section{Objectives}
+\label{ch:intro:sec:objectives}
+
+Same as above, make it sound concrete tho.
+
+\section{Publications}
+\label{ch:intro:sec:publications}
+
+If my name was Gottlob Frege and this was the 20th century, I would list this one:
+
+\begin{itemize}
+  \item \bibentry{frege1923gedankengefuge}
+\end{itemize}
+
+\chapter{Background}
+\label{ch:bg}
+
+In this chapter, we present ...
+Section~\ref{ch:bg:sec:background-section-one} provides information on ...
+Section~\ref{ch:bg:sec:background-section-two} introduces elements of ...
+
+\section{First background section}
+\label{ch:bg:sec:background-section-one}
+
+This section provides a definition of ...
+
+\subsection{A subsection}
+\label{ch:bg:sec:bg-subsection}
+
+This is a subsection.
+
+\subsubsection{A subsubsection}
+\label{ch:bg:sec:bg-subsubsection}
+
+If a subsection wasn't enough, this is a subSUBsection.
+
+\section{Second section}
+\label{ch:bg:sec:section-two}
+
+Unlike Section~\ref{ch:bg:sec:background-section-one}, this section provides a brief introduction to fundamental concepts of ...
+
+
+This is a citation with brackets:~\citep{frege1923gedankengefuge}.
+
+\vspace{1cm}
+
+You can add some space with vspace.
+
+\vspace{1mm}
+
+You can add some space with vspace.
+
+\vspace{1em}
+
+You can add some space with vspace.
+
+\vspace{5px}
+
+You can add some space with vspace.
+
+You can clear the rest of the page with ``clearpage''.
+
+\clearpage
+
+This is a citation without brackets:~\citet{frege1923gedankengefuge}.
+
+We refer to Table~\ref{tab:probability-distribution} like this.
+
+\begin{table}
+  \centering
+  \begin{tabular}{lcccc}
+    \toprule
+    $i$ & 1 & 2 & $\dots$ & $|V|$ \\
+    % \midrule
+    $X_t = x_t$ & ``cat'' & ``dog'' & $\dots$ & ``car'' \\
+    % \midrule
+    $p(x_t \mid x_{<t})_i$ & 0.82 & 0.03 & $\dots$ & 0.01 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Example of a conditional probability distribution.}
+  \label{tab:probability-distribution}
+\end{table}
+
+We refer to Eq.~\ref{eq:gaussian-pdf} like this or as \eqref{eq:gaussian-pdf}. The image could also be a .png or a .jpg file. Just make it something reasonable and your .tex file will probably compile.
+
+The probability density function of a Gaussian is:
+\begin{equation}
+  \mathcal{N}(v ; \mu, \sigma^2) = \frac{1}{\sqrt{2\pi\sigma^2}}\exp\!\left(-\frac{(v-\mu)^2}{2\sigma^2}\right) \,.
+  \label{eq:gaussian-pdf}
+\end{equation}
+
+We refer to Figure~\ref{fig:loss-landscape} like this.
+
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.8\linewidth]{figs/loss_landscape_sgd.pdf}
+  \caption[3D visualization of a non-convex loss function with SGD trajectories.]{3D visualization of a non-convex loss function $\mathcal{L}(\theta)$ with $\theta = \{\theta_1, \theta_2\}$, with three separate SGD optimization runs, starting from different $\theta$ initializations.
+  }
+  \label{fig:loss-landscape}
+\end{figure}
+
+\paragraph{This is a paragraph title.} As you know, we can do footnotes like this.\footnote{This is a footnote with a URL: \url{https://github.com/paolo-gajo/dit_phd_thesis_template}}
+
+\chapter{Conclusions}
+\label{ch:conclusions}
+
+We did it!
+
+\bibliography{refs_phd_thesis}
+\bibliographystyle{plainnat}
+
+\appendix
+
+\chapter{Appendix}
+
+Some information no one will ever read.
+
+
+
+\end{document}
